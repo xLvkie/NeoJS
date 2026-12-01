@@ -9,7 +9,7 @@
 
 ---
 
-## 2. Mapa Rápido de Archivos y Responsabilidades
+## 2. Mapa Rápido de Archivos y Responsabilidades.
 
 | Ruta | Rol principal |
 |---|---|
